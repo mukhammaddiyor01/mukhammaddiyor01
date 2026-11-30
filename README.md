@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov (Adam), Full-Stack &amp; AI Software Engineer | DevOps" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov (Adam), Mobile Full-Stack &amp; AI Engineer" />
 </p>
 
 <p align="center">
@@ -16,12 +16,13 @@
 
 ## A little about me
 
-I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full-Stack & AI Software Engineer** based in Seoul, South Korea. I build healthcare and commerce applications, PDF research tools, and computer vision prototypes. I use Docker and GitHub Actions to package and deliver applications.
+I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Mobile Full-Stack & AI Engineer** based in Seoul, South Korea, with 3 years 4 months of experience. I build mobile apps with React Native and Expo, web interfaces with React and Next.js, and backend services with NestJS, Node.js and FastAPI.
 
 ## Experience
 
-- **Quantum Labs, Tashkent** · Full-Stack, DevOps & AI Engineer · Mar 2025–Dec 2025 and Jan 2022–Aug 2023. Built web applications and role-based healthcare workflows, configured Docker and GitHub Actions, and worked on document retrieval, Gemini integration, and computer vision.
-- **INWARE IT Company, Andijan** · Backend and Frontend Developer · Apr 2019–Jan 2020. Built Next.js and Express features, integrated GraphQL, and implemented JWT authentication, bcrypt password hashing, and multilingual interfaces.
+- **Quantum Labs, Tashkent** · Mobile Full-Stack & AI Engineer · Mar 2025–Dec 2025. Built web and React Native features for patients, doctors, reception and administrators: appointment booking, role-based access, real-time chat and Gemini RAG pipelines.
+- **Quantum Labs, Tashkent** · Mobile Full-Stack & AI Engineer · Jan 2022–Aug 2023. Built web and React Native features for students, professors and administrators, GraphQL course management, and Docker + GitHub Actions delivery.
+- **INWARE IT Company, Andijan** · Backend and Frontend Developer · Apr 2019–Jan 2020. Built Next.js and Express e-commerce features, integrated GraphQL, and implemented JWT authentication, bcrypt password hashing and multilingual interfaces.
 
 ## Selected work
 
@@ -30,8 +31,8 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full-Stack & AI Software Engineer*
     <td width="50%" valign="top">
       <sub>01 / HEALTHCARE · LIVE</sub>
       <h3><a href="https://mnhospital.uz/">MN Hospital ↗</a></h3>
-      <p>Role-based booking, scheduling, and real-time messaging for patients and hospital staff, with a Gemini assistant grounded in public catalog data. Eximbay checkout runs in sandbox mode.</p>
-      <p><code>Next.js</code> <code>NestJS</code> <code>GraphQL</code> <code>MongoDB</code> <code>Docker Compose</code></p>
+      <p>Role-based booking, scheduling, and real-time messaging for patients and hospital staff, with a Gemini assistant grounded in public catalog data. Includes a React Native mobile app. Eximbay checkout runs in sandbox mode.</p>
+      <p><code>Next.js</code> <code>React Native</code> <code>Expo</code> <code>NestJS</code> <code>GraphQL</code> <code>MongoDB</code> <code>Docker Compose</code></p>
     </td>
     <td width="50%" valign="top">
       <sub>02 / COMMERCE · LIVE</sub>
@@ -42,38 +43,52 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full-Stack & AI Software Engineer*
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>03 / EXERCISE TRACKING · LOCAL</sub>
+      <sub>03 / UNIVERSITY · LIVE</sub>
+      <h3><a href="https://mncloud.uz/">MN Cloud ↗</a></h3>
+      <p>A university academic platform for students, professors and admins, with a lesson catalog, community, support and live chat. Mobile app in progress.</p>
+      <p><code>Next.js</code> <code>NestJS</code> <code>GraphQL</code> <code>MongoDB</code> <code>MariaDB</code> <code>WebSocket</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 / EXERCISE TRACKING · LOCAL</sub>
       <h3>Coach App</h3>
       <p>Counts push-ups, squats, and stationary lunges from camera frames using body landmarks and joint angles, with live posture and tracking feedback.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>MediaPipe</code> <code>OpenCV</code></p>
     </td>
-    <td width="50%" valign="top">
-      <sub>04 / WILDLIFE RESEARCH · LOCAL</sub>
-      <h3>WildLifeAI</h3>
-      <p>Screens wildlife photos locally and ranks possible matches across three trained classes: wild boar, hornet, and yellow-legged hornet. It can return no supported match.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>BioCLIP</code> <code>PyTorch</code> <code>PostgreSQL</code></p>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>05 / PDF RESEARCH · LOCAL</sub>
+      <sub>05 / DRIVER SAFETY · ANDROID PROTOTYPE</sub>
+      <h3>SafeDriveAI</h3>
+      <p>Monitors signs of driver drowsiness with the front camera and alerts the driver with sound and vibration.</p>
+      <p><code>Flutter</code> <code>Kotlin</code> <code>CameraX</code> <code>ML Kit</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>06 / PDF RESEARCH · LOCAL</sub>
       <h3>DocChat</h3>
       <p>Finds PDF passages with keyword or local semantic search, links excerpts to original pages, and can draft Gemini answers from passages the reader approves for sharing.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>BGE</code> <code>ONNX Runtime</code> <code>Gemini</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <sub>06 / VIDEO REVIEW · LOCAL</sub>
+      <sub>07 / VIDEO REVIEW · LOCAL</sub>
       <h3>Sports Replay Analyst</h3>
       <p>Reviews table tennis clips frame by frame, with manual table calibration, experimental ball tracking, and bounding-box annotation export.</p>
       <p><code>Python</code> <code>OpenCV</code> <code>FastAPI</code> <code>JavaScript</code></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <sub>07 / FITNESS &amp; NUTRITION · LOCAL</sub>
+    <td width="50%" valign="top">
+      <sub>08 / FITNESS &amp; NUTRITION · LOCAL</sub>
       <h3>TrainAI</h3>
       <p>Tracks private weight goals and workout readiness. Users can preview, save, and approve calorie target changes and review target history.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>Jinja2</code> <code>PostgreSQL</code> <code>SQLAlchemy</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <sub>09 / WILDLIFE RESEARCH · LOCAL</sub>
+      <h3>WildLifeAI</h3>
+      <p>Screens wildlife photos locally and ranks possible matches across three trained classes: wild boar, hornet, and yellow-legged hornet. It can return no supported match.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>BioCLIP</code> <code>PyTorch</code> <code>PostgreSQL</code></p>
     </td>
   </tr>
 </table>
@@ -84,7 +99,8 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full-Stack & AI Software Engineer*
 | :--- | :--- |
 | **Languages** | TypeScript · JavaScript · Python · Java |
 | **Frontend** | React · Next.js · Redux Toolkit · HTML · CSS / SCSS |
-| **Backend & data** | Node.js · Express · NestJS · FastAPI · REST · GraphQL · Apollo · MongoDB · Mongoose · PostgreSQL · WebSockets |
+| **Mobile** | React Native · Expo |
+| **Backend & data** | Node.js · Express · NestJS · FastAPI · REST · GraphQL · Apollo · MongoDB · Mongoose · MariaDB · PostgreSQL · WebSockets |
 | **DevOps** | Ubuntu · Docker Compose · Nginx · DNS · PM2 · GitHub Actions · GitHub Pages · Render |
 | **Applied AI & vision** | RAG · Gemini API · BGE embeddings · ONNX Runtime · PyTorch · OpenCV · MediaPipe · YOLOX |
 | **Development & testing** | Git · Postman · Codex · Cursor · pgAdmin · pytest · Jest · React Testing Library |
