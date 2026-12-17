@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov (Adam), Mobile Full-Stack &amp; AI Engineer" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov (Adam), Mobile Full Stack &amp; AI Engineer" />
 </p>
 
 <p align="center">
@@ -16,13 +16,15 @@
 
 ## A little about me
 
-I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Mobile Full-Stack & AI Engineer** based in Seoul, South Korea, with 3 years 4 months of experience. I build mobile apps with React Native and Expo, web interfaces with React and Next.js, and backend services with NestJS, Node.js and FastAPI.
+I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Mobile Full Stack & AI Engineer** based in Seoul, South Korea, with 3 years and 4 months of experience. I build mobile apps with React Native and Expo, web interfaces with React and Next.js, and backend services with NestJS, Node.js and FastAPI.
+
+[Hospital booking](https://mukhammaddiyor01.github.io/portfolio/#mn-hospital) · [PDF retrieval](https://mukhammaddiyor01.github.io/portfolio/#docchat) · [Android vision](https://mukhammaddiyor01.github.io/portfolio/#safedriveai)
 
 ## Experience
 
-- **Quantum Labs, Tashkent** · Mobile Full-Stack & AI Engineer · Mar 2025–Dec 2025. Built web and React Native features for patients, doctors, reception and administrators: appointment booking, role-based access, real-time chat and Gemini RAG pipelines.
-- **Quantum Labs, Tashkent** · Mobile Full-Stack & AI Engineer · Jan 2022–Aug 2023. Built web and React Native features for students, professors and administrators, GraphQL course management, and Docker + GitHub Actions delivery.
-- **INWARE IT Company, Andijan** · Backend and Frontend Developer · Apr 2019–Jan 2020. Built Next.js and Express e-commerce features, integrated GraphQL, and implemented JWT authentication, bcrypt password hashing and multilingual interfaces.
+- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Mar 2025–Dec 2025. As the sole developer on a three-person team, delivered hospital scheduling, role-based WebSocket messaging and a Gemini assistant that answers questions in Korean, English and Uzbek using public doctor and service listings.
+- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Jan 2022–Aug 2023. Built web and React Native features for students, professors and administrators, GraphQL course management, and Docker + GitHub Actions delivery.
+- **INWARE IT Company, Andijan** · Frontend &amp; Backend Developer · Apr 2019–Jan 2020. Built a multilingual React and Redux storefront with Express and MongoDB. Integrated payments, image uploads, JWT authentication and bcrypt password hashing.
 
 ## Selected work
 
@@ -45,7 +47,7 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Mobile Full-Stack & AI Engineer** 
     <td width="50%" valign="top">
       <sub>03 / UNIVERSITY · LIVE</sub>
       <h3><a href="https://mncloud.uz/">MN Cloud ↗</a></h3>
-      <p>A university academic platform for students, professors and admins, with a lesson catalog, community, support and live chat. Mobile app in progress.</p>
+      <p>A university academic platform for students, professors and admins, with a lesson catalog, community, support and live chat. Added optional MariaDB chat history and a React Native lesson catalog.</p>
       <p><code>Next.js</code> <code>NestJS</code> <code>GraphQL</code> <code>MongoDB</code> <code>MariaDB</code> <code>WebSocket</code></p>
     </td>
     <td width="50%" valign="top">
@@ -65,7 +67,7 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Mobile Full-Stack & AI Engineer** 
     <td width="50%" valign="top">
       <sub>06 / PDF RESEARCH · LOCAL</sub>
       <h3>DocChat</h3>
-      <p>Finds PDF passages with keyword or local semantic search, links excerpts to original pages, and can draft Gemini answers from passages the reader approves for sharing.</p>
+      <p>PDF RAG with local BGE embeddings and page citations. Top-three retrieval found the supporting passage for 35 of 36 answerable synthetic queries across six PDFs. Only approved excerpts are shared with Gemini.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>BGE</code> <code>ONNX Runtime</code> <code>Gemini</code></p>
     </td>
   </tr>
@@ -93,13 +95,19 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Mobile Full-Stack & AI Engineer** 
   </tr>
 </table>
 
+## Education
+
+**Kangwon National University** · Mar 2020–Feb 2026
+
+B.S. in Industrial and Management Engineering and B.A. in English (double major).
+
 ## My toolkit
 
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | TypeScript · JavaScript · Python · Java |
 | **Frontend** | React · Next.js · Redux Toolkit · HTML · CSS / SCSS |
-| **Mobile** | React Native · Expo |
+| **Mobile** | React Native · Expo · Kotlin · CameraX |
 | **Backend & data** | Node.js · Express · NestJS · FastAPI · REST · GraphQL · Apollo · MongoDB · Mongoose · MariaDB · PostgreSQL · WebSockets |
 | **DevOps** | Ubuntu · Docker Compose · Nginx · DNS · PM2 · GitHub Actions · GitHub Pages · Render |
 | **Applied AI & vision** | RAG · Gemini API · BGE embeddings · ONNX Runtime · PyTorch · OpenCV · MediaPipe · YOLOX |
