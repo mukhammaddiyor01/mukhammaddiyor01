@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov (Adam), Mobile Full Stack &amp; AI Engineer" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov (Adam), Full Stack &amp; AI Engineer" />
 </p>
 
 <p align="center">
@@ -16,15 +16,15 @@
 
 ## A little about me
 
-I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Mobile Full Stack & AI Engineer** based in Seoul, South Korea, with 3 years and 4 months of experience. I build mobile apps with React Native and Expo, web interfaces with React and Next.js, and backend services with NestJS, Node.js and FastAPI.
+I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full Stack & AI Engineer** based in Seoul, South Korea, with 3+ years in healthcare, education and e-commerce. I build web interfaces with React and Next.js, mobile apps with React Native and Expo, and backend services with NestJS, Node.js and FastAPI.
 
 [Hospital booking](https://mukhammaddiyor01.github.io/portfolio/#mn-hospital) · [PDF retrieval](https://mukhammaddiyor01.github.io/portfolio/#docchat) · [Android vision](https://mukhammaddiyor01.github.io/portfolio/#safedriveai)
 
 ## Experience
 
-- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Mar 2025–Dec 2025. As the sole developer on a three-person team, delivered hospital scheduling, role-based WebSocket messaging and a Gemini assistant that answers questions in Korean, English and Uzbek using public doctor and service listings.
-- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Jan 2022–Aug 2023. Built web and React Native features for students, professors and administrators, GraphQL course management, and Docker + GitHub Actions delivery.
-- **INWARE IT Company, Andijan** · Frontend &amp; Backend Developer · Apr 2019–Jan 2020. Built a multilingual React and Redux storefront with Express and MongoDB. Integrated payments, image uploads, JWT authentication and bcrypt password hashing.
+- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Mar 2025–Dec 2025. As the sole engineer on a team with a project manager and designer, built the hospital booking system: unique MongoDB indexes against double booking, server-side payment verification, and a Gemini assistant that answers questions in Korean, English and Uzbek using public doctor and service listings only.
+- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Jan 2022–Aug 2023. Replaced separate REST calls with a single GraphQL query across web and React Native apps, added lesson search, bookmarks and timetable validation, and automated delivery with GitHub Actions and Docker.
+- **INWARE IT Company, Andijan** · Frontend &amp; Backend Developer · Apr 2019–Jan 2020. Built a multilingual storefront in React and Redux with Node.js and Express APIs on MongoDB, JWT authentication and bcrypt. Integrated payments and image uploads, then helped test, deploy and hand over.
 
 ## Selected work
 
@@ -105,7 +105,7 @@ B.S. in Industrial and Management Engineering and B.A. in English (double major)
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | TypeScript · JavaScript · Python · Java |
+| **Languages** | TypeScript · JavaScript · Python |
 | **Frontend** | React · Next.js · Redux Toolkit · HTML · CSS / SCSS |
 | **Mobile** | React Native · Expo · Kotlin · CameraX |
 | **Backend & data** | Node.js · Express · NestJS · FastAPI · REST · GraphQL · Apollo · MongoDB · Mongoose · MariaDB · PostgreSQL · WebSockets |
