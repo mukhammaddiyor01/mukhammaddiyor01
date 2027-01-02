@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov (Adam), Full Stack &amp; AI Engineer" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Mukhammaddiyor Ibrokhimov, Full Stack &amp; AI Engineer" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   &nbsp; / &nbsp;
   <a href="https://t.me/IMR0208"><strong>Telegram</strong></a>
   &nbsp; / &nbsp;
-  <a href="https://www.instagram.com/muhammaddiyor_shavkatbek"><strong>Instagram</strong></a>
+  <a href="https://www.linkedin.com/in/mukhammaddiyor01"><strong>LinkedIn</strong></a>
   &nbsp; / &nbsp;
   <a href="https://github.com/mukhammaddiyor01?tab=repositories"><strong>Explore my repositories ↗</strong></a>
 </p>
@@ -16,30 +16,32 @@
 
 ## A little about me
 
-I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full Stack & AI Engineer** based in Seoul, South Korea, with 3+ years in healthcare, education and e-commerce. I build web interfaces with React and Next.js, mobile apps with React Native and Expo, and backend services with NestJS, Node.js and FastAPI.
+I'm **Mukhammaddiyor Ibrokhimov**, a **Full Stack & AI Engineer** based in Seoul, South Korea, with 3+ years in healthcare, education and e-commerce. I build web interfaces with React and Next.js, mobile apps with React Native and Expo, and backend services with NestJS, Node.js and FastAPI.
 
 [Hospital booking](https://mukhammaddiyor01.github.io/portfolio/#mn-hospital) · [PDF retrieval](https://mukhammaddiyor01.github.io/portfolio/#docchat) · [Android vision](https://mukhammaddiyor01.github.io/portfolio/#safedriveai)
 
 ## Experience
 
-- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Mar 2025–Dec 2025. As the sole engineer on a team with a project manager and designer, built the hospital booking system: unique MongoDB indexes against double booking, server-side payment verification, and a Gemini assistant that answers questions in Korean, English and Uzbek using public doctor and service listings only.
-- **Quantum Labs, Tashkent** · Mobile Full Stack & AI Engineer · Jan 2022–Aug 2023. Replaced separate REST calls with a single GraphQL query across web and React Native apps, added lesson search, bookmarks and timetable validation, and automated delivery with GitHub Actions and Docker.
+- **Quantum Labs, Tashkent** · Full Stack & AI Engineer · Mar 2025–Dec 2025. Sole engineer on a three-person team with a project manager and designer. Built a hospital booking system over ten months that the client put into live use: unique MongoDB indexes against double booking, server-side payment verification, and a Gemini assistant that answers questions in Korean, English and Uzbek using public doctor and service listings only.
+- **Quantum Labs, Tashkent** · Full Stack Engineer · Jan 2022–Aug 2023. Replaced separate REST calls with a single GraphQL query across web and React Native apps, added lesson search, bookmarks and timetable validation, and automated delivery with GitHub Actions and Docker.
 - **INWARE IT Company, Andijan** · Frontend &amp; Backend Developer · Apr 2019–Jan 2020. Built a multilingual storefront in React and Redux with Node.js and Express APIs on MongoDB, JWT authentication and bcrypt. Integrated payments and image uploads, then helped test, deploy and hand over.
 
 ## Selected work
+
+These are personal projects from 2026. Code I wrote at Quantum Labs stays in the company's private repositories, so MN Hospital is my own rebuild based on that experience. The live sites are demos, and payments run in test mode.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <sub>01 / HEALTHCARE · LIVE</sub>
       <h3><a href="https://mnhospital.uz/">MN Hospital ↗</a></h3>
-      <p>Role-based booking, scheduling, and real-time messaging for patients and hospital staff, with a Gemini assistant grounded in public catalog data. Includes a React Native mobile app. Eximbay checkout runs in sandbox mode.</p>
+      <p>Hospital booking platform for web and mobile, rebuilt in 2026 from my Quantum Labs experience. Role-based scheduling, real-time messaging and a Gemini assistant that uses public listings only. 39 Jest tests cover the booking logic. Eximbay checkout runs in sandbox mode.</p>
       <p><code>Next.js</code> <code>React Native</code> <code>Expo</code> <code>NestJS</code> <code>GraphQL</code> <code>MongoDB</code> <code>Docker Compose</code></p>
     </td>
     <td width="50%" valign="top">
       <sub>02 / COMMERCE · LIVE</sub>
       <h3><a href="https://mnshop.uz/">MNShop ↗</a></h3>
-      <p>An Uzbek-inspired multi-vendor storefront with order tracking, Seller Studio, and a server-rendered admin console.</p>
+      <p>Clothing store that restores stock on failed orders, with order tracking, a seller workspace and a server-rendered admin console. Payments run in the Toss sandbox.</p>
       <p><code>React</code> <code>Redux Toolkit</code> <code>Express</code> <code>EJS</code> <code>MongoDB</code></p>
     </td>
   </tr>
@@ -47,7 +49,7 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full Stack & AI Engineer** based i
     <td width="50%" valign="top">
       <sub>03 / UNIVERSITY · LIVE</sub>
       <h3><a href="https://mncloud.uz/">MN Cloud ↗</a></h3>
-      <p>A university academic platform for students, professors and admins, with a lesson catalog, community, support and live chat. Added optional MariaDB chat history and a React Native lesson catalog.</p>
+      <p>University course platform for students, professors and admins. Rejects timetable edits based on outdated data, so earlier changes are not overwritten. Includes live chat, MariaDB chat history and a React Native app.</p>
       <p><code>Next.js</code> <code>NestJS</code> <code>GraphQL</code> <code>MongoDB</code> <code>MariaDB</code> <code>WebSocket</code></p>
     </td>
     <td width="50%" valign="top">
@@ -61,7 +63,7 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full Stack & AI Engineer** based i
     <td width="50%" valign="top">
       <sub>05 / DRIVER SAFETY · ANDROID PROTOTYPE</sub>
       <h3>SafeDriveAI</h3>
-      <p>Monitors signs of driver drowsiness with the front camera and alerts the driver with sound and vibration.</p>
+      <p>Android app that alerts drivers to prolonged eye closure. A separate PyTorch model reached 86.1% accuracy and 96.5% closed-eye recall on 10,227 images from six drivers not used in training.</p>
       <p><code>Flutter</code> <code>Kotlin</code> <code>CameraX</code> <code>ML Kit</code></p>
     </td>
     <td width="50%" valign="top">
@@ -85,14 +87,6 @@ I'm **Mukhammaddiyor Ibrokhimov (Adam)**, a **Full Stack & AI Engineer** based i
       <p><code>Python</code> <code>FastAPI</code> <code>Jinja2</code> <code>PostgreSQL</code> <code>SQLAlchemy</code></p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <sub>09 / WILDLIFE RESEARCH · LOCAL</sub>
-      <h3>WildLifeAI</h3>
-      <p>Screens wildlife photos locally and ranks possible matches across three trained classes: wild boar, hornet, and yellow-legged hornet. It can return no supported match.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>BioCLIP</code> <code>PyTorch</code> <code>PostgreSQL</code></p>
-    </td>
-  </tr>
 </table>
 
 ## Education
@@ -107,7 +101,7 @@ B.S. in Industrial and Management Engineering and B.A. in English (double major)
 | :--- | :--- |
 | **Languages** | TypeScript · JavaScript · Python |
 | **Frontend** | React · Next.js · Redux Toolkit · HTML · CSS / SCSS |
-| **Mobile** | React Native · Expo · Kotlin · CameraX |
+| **Mobile** | React Native · Expo · Flutter · Dart · Kotlin · CameraX |
 | **Backend & data** | Node.js · Express · NestJS · FastAPI · REST · GraphQL · Apollo · MongoDB · Mongoose · MariaDB · PostgreSQL · WebSockets |
 | **DevOps** | Ubuntu · Docker Compose · Nginx · DNS · PM2 · GitHub Actions · GitHub Pages · Render |
 | **Applied AI & vision** | RAG · Gemini API · BGE embeddings · ONNX Runtime · PyTorch · OpenCV · MediaPipe · YOLOX |
