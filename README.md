@@ -22,8 +22,8 @@ I'm **Mukhammaddiyor Ibrokhimov**, a **Full Stack & AI Engineer** based in Seoul
 
 ## Experience
 
-- **Quantum Labs, Tashkent** · Full Stack & AI Engineer · Mar 2025–Dec 2025. Sole engineer on a three-person team with a project manager and designer. Built a hospital booking system over ten months that the client put into live use: unique MongoDB indexes against double booking, server-side payment verification, and a Gemini assistant that answers questions in Korean, English and Uzbek using public doctor and service listings only.
-- **Quantum Labs, Tashkent** · Full Stack Engineer · Jan 2022–Aug 2023. Replaced separate REST calls with a single GraphQL query across web and React Native apps, added lesson search, bookmarks and timetable validation, and automated delivery with GitHub Actions and Docker.
+- **Quantum Labs, Tashkent** · Full Stack & AI Engineer · Mar 2025–Dec 2025 · Remote. Sole engineer on a three-person team with a project manager and designer. Built a hospital booking system over ten months that the client put into live use: unique MongoDB indexes against double booking, server-side payment verification, and a Gemini assistant that answers questions in Korean, English and Uzbek using public doctor and service listings only.
+- **Quantum Labs, Tashkent** · Full Stack Engineer · Jan 2022–Aug 2023 · Remote. Replaced separate REST calls with a single GraphQL query across web and React Native apps, added lesson search, bookmarks and timetable validation, and automated delivery with GitHub Actions and Docker.
 - **INWARE IT Company, Andijan** · Frontend &amp; Backend Developer · Apr 2019–Jan 2020. Built a multilingual storefront in React and Redux with Node.js and Express APIs on MongoDB, JWT authentication and bcrypt. Integrated payments and image uploads, then helped test, deploy and hand over.
 
 ## Selected work
@@ -35,13 +35,13 @@ These are personal projects from 2026. Code I wrote at Quantum Labs stays in the
     <td width="50%" valign="top">
       <sub>01 / HEALTHCARE · LIVE</sub>
       <h3><a href="https://mnhospital.uz/">MN Hospital ↗</a></h3>
-      <p>Hospital booking platform for web and mobile, rebuilt in 2026 from my Quantum Labs experience. Role-based scheduling, real-time messaging and a Gemini assistant that uses public listings only. 39 Jest tests cover the booking logic. Eximbay checkout runs in sandbox mode.</p>
+      <p>Hospital booking platform for web and mobile, rebuilt in 2026 from my Quantum Labs experience. Role-based scheduling, real-time messaging and a Gemini assistant that uses public listings only. In a test with 50 patients booking one slot at once, exactly one succeeds; 524 tests run on every push. Eximbay checkout runs in sandbox mode.</p>
       <p><code>Next.js</code> <code>React Native</code> <code>Expo</code> <code>NestJS</code> <code>GraphQL</code> <code>MongoDB</code> <code>Docker Compose</code></p>
     </td>
     <td width="50%" valign="top">
       <sub>02 / COMMERCE · LIVE</sub>
       <h3><a href="https://mnshop.uz/">MNShop ↗</a></h3>
-      <p>Clothing store that restores stock on failed orders, with order tracking, a seller workspace and a server-rendered admin console. Payments run in the Toss sandbox.</p>
+      <p>Clothes with Uzbek designs, made in Korea. Restores stock on failed orders, with order tracking, a seller workspace and a server-rendered admin console. Payments run in the Toss sandbox.</p>
       <p><code>React</code> <code>Redux Toolkit</code> <code>Express</code> <code>EJS</code> <code>MongoDB</code></p>
     </td>
   </tr>
@@ -97,15 +97,12 @@ B.S. in Industrial and Management Engineering and B.A. in English (double major)
 
 ## My toolkit
 
-| Area | Technologies |
+| | |
 | :--- | :--- |
-| **Languages** | TypeScript · JavaScript · Python |
-| **Frontend** | React · Next.js · Redux Toolkit · HTML · CSS / SCSS |
-| **Mobile** | React Native · Expo · Flutter · Dart · Kotlin · CameraX |
-| **Backend & data** | Node.js · Express · NestJS · FastAPI · REST · GraphQL · Apollo · MongoDB · Mongoose · MariaDB · PostgreSQL · WebSockets |
-| **DevOps** | Ubuntu · Docker Compose · Nginx · DNS · PM2 · GitHub Actions · GitHub Pages · Render |
-| **Applied AI & vision** | RAG · Gemini API · BGE embeddings · ONNX Runtime · PyTorch · OpenCV · MediaPipe · YOLOX |
-| **Development & testing** | Git · Postman · Codex · Cursor · pgAdmin · pytest · Jest · React Testing Library |
+| **Core** | TypeScript · React · Next.js · React Native · Node.js · NestJS · GraphQL · MongoDB |
+| **Also used** | JavaScript · Express · REST · WebSockets · Redux Toolkit · Expo · PostgreSQL · MariaDB · Flutter · Kotlin |
+| **Applied AI** | Python · FastAPI · Gemini API · RAG · BGE · ONNX Runtime · PyTorch · OpenCV · ML Kit · MediaPipe |
+| **DevOps and testing** | Docker · Nginx · Ubuntu · GitHub Actions · Jest · pytest |
 
 ## One contribution at a time
 
